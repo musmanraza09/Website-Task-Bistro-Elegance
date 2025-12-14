@@ -1,0 +1,181 @@
+/* ================= GLOBAL ================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  padding-top: 90px; /* fixed navbar space */
+  background-color: #fff;
+}
+
+/* ================= NAVBAR ================= */
+.navbar .nav-link {
+  color: #333;
+  font-weight: 500;
+  padding: 8px 18px;
+  border-radius: 8px;
+  transition: 0.3s ease;
+}
+
+.custom-active {
+  border: 2px solid #ef4d3c;
+  color: #ef4d3c !important;
+}
+
+.navbar .nav-link:hover {
+  color: #ef4d3c;
+}
+
+@media (max-width: 991px) {
+  .navbar-nav {
+    padding-top: 15px;
+  }
+
+  .nav-link {
+    text-align: center;
+  }
+}
+
+/* ================= HERO SECTION ================= */
+.sec-1 {
+  min-height: 90vh;
+  background-image: url("./assets/bg-img.jpeg");
+  background-repeat: no-repeat;
+  background-position: center right;
+  background-size: cover;
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.sec-1::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(255, 255, 255, 0.85);
+}
+
+.sec-1 .container {
+  position: relative;
+  z-index: 1;
+}
+
+.Sec-1-h1 {
+  font-size: 60px;
+  font-weight: 700;
+  color: #333;
+  line-height: 1.2;
+}
+
+.sec-1 p {
+  font-size: 16px;
+}
+
+.sec-1-btn {
+  margin-top: 20px;
+}
+
+/* ================= HERO RESPONSIVE ================= */
+@media (max-width: 1200px) {
+  .Sec-1-h1 {
+    font-size: 52px;
+  }
+}
+
+@media (max-width: 992px) {
+  .Sec-1-h1 {
+    font-size: 44px;
+  }
+
+  .sec-1 p {
+    font-size: 15px;
+  }
+
+  .sec-1 {
+    background-position: center;
+  }
+}
+
+@media (max-width: 576px) {
+  .sec-1 {
+    min-height: 100vh;
+    padding: 0 15px;
+    text-align: center;
+  }
+
+  .Sec-1-h1 {
+    font-size: 32px;
+  }
+
+  .sec-1 p {
+    font-size: 14px;
+  }
+
+  .sec-1-btn {
+    font-size: 15px;
+    padding: 12px 26px;
+  }
+}
+
+/* ================= MENU SECTION ================= */
+.menu-card {
+  border-radius: 16px;
+  transition: 0.3s ease;
+}
+
+.menu-card img {
+  height: 230px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin: 15px;
+}
+
+.menu-card:hover {
+  transform: translateY(-6px);
+}
+
+.menu-card .card-title {
+  font-size: 22px;
+}
+
+.menu-card .card-text {
+  font-size: 15px;
+}
+
+/* ================= MENU RESPONSIVE ================= */
+@media (max-width: 992px) {
+  .menu-card img {
+    height: 200px;
+  }
+
+  section h1 {
+    font-size: 42px !important;
+  }
+}
+
+@media (max-width: 576px) {
+  section h1 {
+    font-size: 32px !important;
+  }
+
+  .menu-card img {
+    height: 180px;
+    margin: 10px;
+  }
+
+  .menu-card h4 {
+    font-size: 18px;
+  }
+
+  .menu-card p {
+    font-size: 14px;
+  }
+
+  .menu-card button {
+    font-size: 14px;
+    padding: 6px 18px;
+  }
+}
